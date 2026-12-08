@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del pupitre al ambiente preparado · Atlas digital</title>
+<meta name="description" content="Atlas digital del libro «Del pupitre al ambiente preparado. Una actualización crítica del método Montessori para las unidades educativas de Bolivia», de Lola Colque Jiménez.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2333;--muted:#5a6476;--paper:#fffdf8;--line:#e3dccd;--gold:#E0A526;--navy:#14315C;--c:#14315C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+nav.top{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:14px;height:60px;overflow-x:auto;scrollbar-width:none}
+nav.top .brand{font:700 15px Fraunces,serif;white-space:nowrap;margin-right:8px;text-decoration:none}
+nav.top a.chip{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 13px Inter;color:#fff;text-decoration:none;opacity:.9;transition:transform .15s}
+nav.top a.chip:hover{transform:scale(1.12);opacity:1}
+header.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+header.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;min-height:540px;padding-top:40px;padding-bottom:40px}
+.kicker{font:700 13px Inter;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+header.hero h1{font-size:clamp(38px,5.6vw,66px);margin:14px 0 16px;color:var(--navy)}
+header.hero p.sub{font:italic 500 21px/1.45 Fraunces,serif;color:var(--muted);margin:0 0 22px}
+header.hero .author{font-weight:700}
+#heroTorus{width:100%;height:460px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;border:2px solid var(--navy);font:600 15px Inter;text-decoration:none;color:var(--navy);background:#fff;cursor:pointer}
+.btn.fill{background:var(--navy);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.howto{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:40px auto}
+.howto div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.howto b{display:block;font:700 17px Fraunces,serif;margin-bottom:4px}
+.part{padding:70px 0 20px;text-align:center}
+.part .n{font:700 14px Inter;letter-spacing:.3em;color:var(--pc)}
+.part h2{font-size:clamp(28px,4vw,44px);margin-top:8px}
+.part hr{width:120px;border:0;border-top:5px solid var(--pc);margin:22px auto 0}
+section.cap{padding:56px 0;border-top:1px solid var(--line)}
+.caphead{display:flex;gap:20px;align-items:flex-start;margin-bottom:22px}
+.capnum{flex:none;width:74px;height:74px;border-radius:20px;background:var(--c);color:#fff;display:grid;place-items:center;font:700 34px Fraunces,serif}
+.caphead .lbl{font:700 13px Inter;letter-spacing:.2em;color:var(--c)}
+.caphead h2{font-size:clamp(26px,3.4vw,38px);margin-top:4px}
+.idea{background:color-mix(in srgb,var(--c) 9%,white);border-top:3px solid var(--c);border-bottom:3px solid var(--c);padding:16px 20px;font:500 19px/1.5 Fraunces,serif;margin:0 0 22px}
+.idea b{color:var(--c);font-family:Inter;font-size:14px;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.scene{border-left:4px solid color-mix(in srgb,var(--c) 45%,white);padding:4px 0 4px 18px;font-style:italic;color:#333}
+.scene b{font-style:normal;color:var(--c)}
+.secs{list-style:none;padding:0;margin:0}
+.secs li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.secs li.tool{font-weight:700;color:var(--c);border:0;margin-top:6px}
+figure{margin:26px 0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;cursor:zoom-in}
+figure img{width:100%;display:block;border-radius:10px}
+figcaption{font-size:13.5px;color:var(--muted);text-align:center;padding-top:8px;font-style:italic}
+.panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;margin:26px 0;box-shadow:0 6px 20px rgba(27,35,51,.05)}
+.panel h3{font-size:22px;margin-bottom:6px;color:var(--c)}
+.panel p.hint{color:var(--muted);font-size:14.5px;margin:0 0 12px}
+.three{width:100%;height:460px;border-radius:14px;background:radial-gradient(circle at 50% 40%,#fff,#f4efe4);touch-action:none}
+.seg{display:inline-flex;border:2px solid var(--c);border-radius:999px;overflow:hidden;margin:0 0 12px}
+.seg button{border:0;background:#fff;color:var(--c);font:600 14px Inter;padding:8px 14px;cursor:pointer}
+.seg button.on{background:var(--c);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--muted);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:22px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.vthumb{position:relative;aspect-ratio:16/9;background:#222 center/cover;cursor:pointer}
+.vthumb::after{content:"";position:absolute;inset:0;margin:auto;width:66px;height:46px;border-radius:12px;background:rgba(200,30,30,.92) url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z" fill="white"/></svg>') center/30px no-repeat}
+.vthumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vlink{aspect-ratio:16/9;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 85%,black),var(--c));color:#fff;font:700 15px Inter;letter-spacing:.1em;text-decoration:none}
+.vbody{padding:12px 14px 14px;font-size:14.5px}
+.vbody b{display:block;font-size:15.5px;margin-bottom:2px}
+.vbody .src{color:var(--muted);font-size:13px}
+.acts{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;max-height:560px;overflow:auto;padding:2px}
+.act{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper);font-size:14px}
+.act .h{display:flex;gap:8px;align-items:baseline}
+.act .num{font:700 20px Fraunces,serif;color:var(--c)}
+.act b{font-size:15px}
+.tag{display:inline-block;font:700 11px Inter;padding:2px 7px;border-radius:99px;margin:6px 4px 0 0;color:#fff}
+.tN{background:#1565C0}.tL{background:#2E7D32}.tP{background:#8E24AA}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.filters button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:600 13px Inter;cursor:pointer}
+.filters button.on{background:var(--c);border-color:var(--c);color:#fff}
+.erce{display:grid;gap:14px}
+.erce .row{display:grid;grid-template-columns:190px 1fr 70px;align-items:center;gap:12px;font-size:15px}
+.people{display:flex;gap:6px}
+.people span{width:26px;height:34px;border-radius:13px 13px 6px 6px;background:#d9d4c7;position:relative}
+.people span.low{background:var(--c)}
+.people span::before{content:"";position:absolute;top:-12px;left:6px;width:14px;height:14px;border-radius:50%;background:inherit}
+.bars .r{display:grid;grid-template-columns:220px 1fr;align-items:center;gap:10px;font-size:14px;margin:6px 0}
+.bars .b{height:22px;border-radius:6px;background:var(--c);position:relative;transition:width 1s}
+.bars .b span{position:absolute;right:-46px;top:1px;font-weight:700;font-size:13px}
+.bars .ns{opacity:.4}
+.bars h4{margin:14px 0 4px;font:700 14px Inter;color:var(--c)}
+.stairs{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:end;height:330px}
+.stairs div{border-radius:14px;padding:14px;color:#fff;font-size:14px;cursor:pointer;transition:transform .2s}
+.stairs div:hover{transform:translateY(-4px)}
+.stairs b{display:block;font:700 18px Fraunces,serif}
+.prompt{background:#14315C;color:#fff;border-radius:14px;padding:16px;font:14px/1.55 ui-monospace,Menlo,monospace;white-space:pre-wrap;position:relative}
+.prompt button{position:absolute;top:10px;right:10px}
+canvas.net{width:100%;height:380px;display:block}
+#lightbox{position:fixed;inset:0;background:rgba(20,24,33,.88);display:none;place-items:center;z-index:50;cursor:zoom-out;padding:20px}
+#lightbox img{max-width:96vw;max-height:94vh;border-radius:12px;background:#fff}
+footer{background:#14315C;color:#e9edf5;padding:40px 0;margin-top:60px;font-size:14.5px}
+footer a{color:#fff}
+@media (max-width:820px){header.hero .wrap{grid-template-columns:1fr}#heroTorus{height:320px}.grid2,.howto{grid-template-columns:1fr}.stairs{height:auto;grid-template-columns:1fr 1fr}.erce .row{grid-template-columns:1fr}.bars .r{grid-template-columns:130px 1fr}}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<nav class="top"><div class="wrap" id="nav"><a class="brand" href="#inicio">Del pupitre al ambiente preparado</a></div></nav>
+<header class="hero" id="inicio"><div class="wrap">
+  <div>
+    <div class="kicker">Atlas digital del libro</div>
+    <h1>Del pupitre al ambiente preparado</h1>
+    <p class="sub">Una actualización crítica del método Montessori para las unidades educativas de Bolivia</p>
+    <p><span class="author">Lola Colque Jiménez</span> · Libro 2</p>
+    <div class="btns"><a class="btn fill" href="#cap10">Ir a las 30 actividades</a><a class="btn" href="#cap11">Explorar el toro en 3D</a><a class="btn" href="#videos">Videos y enlaces</a></div>
+  </div>
+  <div id="heroTorus" aria-label="Toro animado"></div>
+</div></header>
+<div class="wrap">
+  <div class="howto">
+    <div><b>Desde el libro</b>Cada capítulo tiene un código QR que lleva directamente a su sección de este atlas.</div>
+    <div><b>Para el aula y el consejo de profesores</b>Los esquemas se amplían con un clic; los modelos 3D se giran con el dedo o el ratón.</div>
+    <div><b>Para seguir estudiando</b>Cada capítulo reúne videos y enlaces seleccionados; los videos se cargan solo cuando se los pulsa.</div>
+  </div>
+</div>
+<main id="main"></main>
+<section class="cap" id="videos" style="--c:#14315C"><div class="wrap">
+  <div class="caphead"><div class="capnum">▶</div><div><div class="lbl">BIBLIOTECA</div><h2>Todos los videos y enlaces</h2></div></div>
+  <p>La lista completa, ordenada por capítulo. Los enlaces se comprobaron entre noviembre y diciembre de 2026; si alguno deja de funcionar, búsquelo por su título.</p>
+  <div id="allvideos"></div>
+</div></section>
+<footer><div class="wrap">
+  <p><b>Del pupitre al ambiente preparado.</b> Una actualización crítica del método Montessori para las unidades educativas de Bolivia. Lola Colque Jiménez.</p>
+  <p>Este atlas acompaña al libro impreso. Los videos pertenecen a sus autores y se enlazan desde sus plataformas originales. Los esquemas son elaboración propia.</p>
+</div></footer>
+<div id="lightbox"><img alt=""></div>
+
+<script>
+const DATA = {"chapters": [{"n": 1, "t": "El pupitre persiste", "col": "#C62828", "part": "I", "idea": "La enseñanza transmisiva sobrevive en Bolivia no porque los maestros la defiendan, sino porque está inscrita en la organización material del aula, del tiempo y de la evaluación, y ninguna reforma la ha desmontado desde ahí.", "scene_t": "Escena: un martes en 3.º B", "scene": "Son las 8:10 en la Unidad Educativa Illimani, en un distrito de El Alto. El profesor Freddy escribe en la pizarra el título «Los sustantivos» y lo subraya dos veces. Treinta y seis estudiantes, sentados en bancos de a dos, lo copian. Después viene la definición, que el profesor dicta despacio, y tres ejemplos. A las 8:40, Jhoel ya terminó de copiar y mira por la ventana; Ayelén todavía va por la segunda línea porque …", "secs": ["1.1 Lo que Freire llamó educación bancaria", "1.2 La gramática escolar: por qué el pupitre resiste", "1.3 Lo que dicen los datos de aprendizaje", "1.4 La brecha entre el currículo y la práctica", "1.5 Un vacío que también es un dato", "1.6 Lo que no es el problema"], "tool": "Herramienta 1. Ficha de observación del aula", "esq": [{"f": "esquema_1_1.png", "c": "Dos gramáticas del aula: la transmisiva y la activa guiada"}]}, {"n": 2, "t": "Lo que la ley ya pide", "col": "#2E7D32", "part": "I", "idea": "La normativa boliviana vigente no solo permite una pedagogía como la de Montessori; la pide en casi todo, aunque con un lenguaje distinto, y la nueva ley en construcción es la oportunidad para darle a esos principios un dispositivo de aula.", "scene_t": "Escena: la reunión de planificación", "scene": "Es febrero y la directora Marina reúne a los maestros de la Unidad Educativa Illimani para el plan anual. Rosmery, maestra de inicial, propone algo que vio en un curso virtual: dedicar dos horas diarias a que los niños elijan actividades con materiales, como en las escuelas Montessori. El profesor Freddy duda: «¿Y el plan de desarrollo curricular? ¿Y los cuatro momentos? Si viene el técnico distrital, ¿qué le muestro…", "secs": ["2.1 La Constitución y la Ley 070", "2.2 El currículo base y sus momentos metodológicos", "2.3 La Ley 548 y la disciplina sin humillación", "2.4 La nueva ley: una ventana", "2.5 Warisata: el antecedente que ya teníamos", "2.6 Convergencias y tensiones"], "tool": "Herramienta 2. Matriz norma-aula", "esq": [{"f": "esquema_2_1.png", "c": "Correspondencias entre la Ley 070 y el método Montessori"}]}, {"n": 3, "t": "Leer a Montessori", "col": "#6A1B9A", "part": "II", "idea": "Para aplicar a Montessori hoy hay que leerla como se lee a un clásico, separando lo que observó de cómo lo explicó, y tratando su método como un programa de investigación que se pone a prueba, no como un dogma que se defiende ni como una moda que se consume.", "scene_t": "Escena: el curso de los sábados", "scene": "La maestra Rosmery se inscribió en un taller sabatino sobre Montessori. La facilitadora reparte fotocopias de La mente absorbente del niño y lee en voz alta: «El niño crea su propia \"carne mental\", utilizando las cosas que se hallan en su ambiente». Un maestro joven pregunta si eso está comprobado por la neurociencia. La facilitadora responde que sí, que «Montessori se adelantó cien años a la neurociencia». Otra maes…", "secs": ["3.1 Dos maneras de perder a un clásico", "3.2 Montessori en su horizonte", "3.3 Observación e interpretación: un ejercicio de lectura", "3.4 Montessori como programa de investigación", "3.5 La advertencia de Sokal y Bricmont", "3.6 La primera crítica: Kilpatrick, 1914"], "tool": "Herramienta 3. Guía de lectura crítica de un texto pedagógico", "esq": [{"f": "esquema_3_1.png", "c": "El método Montessori leído como programa de investigación"}]}, {"n": 4, "t": "El núcleo firme", "col": "#1565C0", "part": "II", "idea": "El núcleo firme del método Montessori puede reconstruirse, a partir de sus propios textos, en ocho principios que juntos forman una gramática del aula; cualquier aplicación que conserve los ocho puede llamarse Montessori, aunque cambie los materiales, y cualquiera que abandone alguno no debería llamarse así.", "scene_t": "Escena: la mesa de los cilindros", "scene": "En el aula de inicial de la maestra Rosmery hay, desde hace una semana, un bloque de madera con diez cilindros de distinto diámetro que encajan cada uno en su hueco. Lo fabricó un carpintero del barrio con madera de pino. Ayelén, de cinco años, lo saca del estante, saca los cilindros uno por uno y los vuelve a meter. Al final le sobra uno grande y queda un hueco pequeño. Se queda mirando. Saca todos otra vez. Lo inte…", "secs": ["4.1 Por qué reconstruir el núcleo", "4.2 Primer principio: el ambiente preparado", "4.3 Segundo principio: libertad dentro de límites", "4.4 Tercer principio: actividad elegida, repetición y concentración", "4.5 Cuarto principio: control del error, sin premios ni castigos", "4.6 Quinto principio: el análisis o aislamiento de la dificultad", "4.7 Sexto principio: la mano y la vida práctica", "4.8 Séptimo principio: la comunidad de edades mixtas", "4.9 Octavo principio: el adulto que observa, presenta y se retira", "4.10 La coherencia del conjunto"], "tool": "Herramienta 4. Autoevaluación docente por principio", "esq": [{"f": "esquema_4_1.png", "c": "Los ocho principios del núcleo firme"}]}, {"n": 5, "t": "La evidencia sobre Montessori", "col": "#00838F", "part": "III", "idea": "La investigación rigurosa sobre Montessori, incluidos dos ensayos aleatorios basados en sorteos de admisión y una revisión sistemática de 32 estudios, muestra efectos positivos, modestos pero consistentes, en funciones ejecutivas, lectura, matemática y bienestar escolar, sobre todo en el nivel inicial y cuando el método se aplica con fidelidad; también muestra lo que todavía no sabemos.", "scene_t": "Escena: el técnico distrital", "scene": "La directora Marina presenta al técnico distrital la idea de un piloto Montessori en inicial y primer año. El técnico escucha con interés y pregunta: «¿Y hay pruebas de que funciona? Porque cada año llega una novedad: inteligencias múltiples, gimnasia cerebral, aprendizaje basado en proyectos. ¿Por qué esto sería distinto?». Marina no sabe qué responder. Sabe que en internet hay testimonios entusiastas, pero sospecha…", "secs": ["5.1 Por qué es difícil evaluar Montessori", "5.2 Los estudios clave", "5.3 Cómo interpretar estos números", "5.4 Lo que no sabemos", "5.5 Una cuestión de equidad", "5.6 ¿Proyectos o pupitre? Lo que hacen otros países"], "tool": "Herramienta 5. Cómo leer un estudio sobre un método educativo", "esq": [{"f": "esquema_5_1.png", "c": "Tamaños de efecto de Montessori según la evidencia más sólida"}]}, {"n": 6, "t": "Respaldos: motivación, funciones ejecutivas, cuerpo y error", "col": "#EF6C00", "part": "III", "idea": "Cinco de los ocho principios de Montessori reciben hoy un respaldo sólido de las ciencias del aprendizaje: la motivación autónoma, el desarrollo de las funciones ejecutivas, el papel del cuerpo y la mano, el aprendizaje a partir del error con retroalimentación y la importancia de un clima sin miedo; pero el respaldo llega con matices que obligan a precisar cómo se aplican.", "scene_t": "Escena: la carita feliz", "scene": "En 2.º A de la Unidad Educativa Los Tajibos, en Santa Cruz, la maestra Sonia tiene en la pared un cartel con los nombres de todos los estudiantes y una columna de caritas felices. Quien termina primero la tarea recibe una carita; quien junta diez recibe un dulce el viernes. Funciona: los niños terminan rápido. Pero Sonia nota algo que no esperaba. Cuando en una clase no hay caritas, varios preguntan «¿esto vale?» ant…", "secs": ["6.1 Premios, elogios y motivación", "6.2 Funciones ejecutivas y autorregulación", "6.3 El cuerpo, la mano y el pensamiento", "6.4 Aprender del error: los cuatro pilares", "6.5 Emoción, estrés y clima de aula", "6.6 Aprender entre pares"], "tool": "Herramienta 6. Protocolo de retroalimentación sin premios ni humillación", "esq": [{"f": "esquema_6_1.png", "c": "Los cuatro pilares del aprendizaje y su correlato en el método Montessori"}]}, {"n": 7, "t": "Revisiones: períodos sensibles, guía explícita y juego", "col": "#AD1457", "part": "III", "idea": "Tres piezas del cinturón protector de Montessori deben revisarse a la luz de la evidencia actual: los períodos sensitivos no son ventanas que se cierran sino momentos de mayor facilidad; el método no es de «mínima guía» y debe asumir con claridad su componente de instrucción explícita; y el lugar del juego y la fantasía necesita una formulación más matizada.", "scene_t": "Escena: dos maestros discuten", "scene": "En la sala de profesores, el profesor Freddy comenta un video que vio: un especialista explica que «lo que el niño no aprende antes de los seis años ya no lo aprende nunca, porque se cierran las ventanas del cerebro». Rosmery se preocupa: la mitad de sus estudiantes de primero llegó sin haber pasado por inicial. Desde el fondo, un maestro de matemática de secundaria, que acaba de terminar una maestría, interviene: «Y…", "secs": ["7.1 De los períodos sensitivos a los períodos sensibles", "7.2 ¿Aprendizaje por descubrimiento? La objeción de la carga cognitiva", "7.3 Juego guiado: el lugar de Montessori en el continuo", "7.4 La lección en tres tiempos, actualizada", "7.5 Fantasía, realidad y relato"], "tool": "Herramienta 7. La lección en cuatro tiempos", "esq": [{"f": "esquema_7_1.png", "c": "El continuo de la guía: dónde se ubica Montessori"}]}, {"n": 8, "t": "Subversiones: lo que Montessori no vio", "col": "#4527A0", "part": "III", "idea": "Aplicar Montessori en Bolivia exige subvertir, no solo revisar, cinco supuestos del método que su época no le permitió ver: el niño como individuo aislado de su comunidad, el niño sin lengua ni cultura, la separación entre aprendizaje y trabajo productivo, la ingenuidad ante la ciencia de moda y la ilusión de un adulto neutral.", "scene_t": "Escena: la escuela seccional", "scene": "A tres horas de El Alto, en el altiplano norte, don Celestino es el único maestro de una escuela seccional multigrado con 19 estudiantes de 1.º a 6.º de primaria. Casi todos hablan aymara en casa. Cuando la directora Marina le cuenta del proyecto Montessori, don Celestino sonríe: «Aquí los grandes ya enseñan a los chicos, porque yo no doy abasto. Y los niños aprenden a sembrar y a contar viendo a sus papás en la chac…", "secs": ["8.1 Subvertir, no descartar", "8.2 Primera subversión: de la autoconstrucción individual al aprendizaje comunitario", "8.3 Segunda subversión: del niño universal al niño plurilingüe y situado", "8.4 Tercera subversión: del trabajo como desarrollo al trabajo productivo", "8.5 Cuarta subversión: contra los neuromitos, incluidos los nuestros", "8.6 Quinta subversión: el adulto no es neutral", "8.7 Disciplina: de la «reprensión vigorosa» a la reparación"], "tool": "Herramienta 8. Filtro de neuromitos", "esq": [{"f": "esquema_8_1.png", "c": "Cinco subversiones: lo que Montessori no vio"}]}, {"n": 9, "t": "El ambiente preparado sociocomunitario", "col": "#558B2F", "part": "IV", "idea": "El ambiente preparado sociocomunitario conserva el núcleo firme de Montessori, incorpora las revisiones y subversiones de la Parte III, se expresa en el lenguaje del currículo boliviano y funciona con 35 estudiantes, bancos escolares y materiales de bajo costo.", "scene_t": "Escena: el aula reorganizada", "scene": "Es junio en la Unidad Educativa Illimani. El aula de 1.º A, que en febrero tenía nueve filas de bancos dobles mirando a la pizarra, ahora tiene los bancos agrupados en seis islas, dos estantes bajos hechos con cajones de fruta lijados y pintados, y un rincón con mantas y aguayos doblados que los niños extienden en el piso para trabajar. En los estantes hay una yupana de madera, bandejas con semillas para contar, letr…", "secs": ["9.1 Ocho principios actualizados", "9.2 Correspondencia con el currículo base", "9.3 El aula de 35 con bancos", "9.4 Materiales de bajo costo con control del error", "9.5 Por niveles", "9.6 Lo que no cambia"], "tool": "Herramienta 9. Plan de desarrollo curricular con ciclo de trabajo", "esq": [{"f": "esquema_9_1.png", "c": "El aula de 35 reorganizada en áreas de trabajo"}]}, {"n": 10, "t": "Lo que ya tenemos: ideas condensadas y actividades para el lunes", "col": "#D84315", "part": "IV", "idea": "La escuela boliviana tiene más recursos de los que cree, porque lo que más enseña no se compra: el tiempo bien repartido, la conversación, el cuerpo, la memoria que se ejercita, los compañeros como tutores y un lugar del maestro que causa preguntas; la neurociencia, la lingüística y el psicoanálisis coinciden en que eso funciona.", "scene_t": "Escena: la lista de quejas", "scene": "Es el primer consejo de profesores del año en la Unidad Educativa Los Tajibos, en Santa Cruz de la Sierra. La directora, la licenciada Gladys, escribe en la pizarra «¿Qué nos impide enseñar de otra manera?». En diez minutos la pizarra se llena: «No hay presupuesto». «Tenemos 40 por curso». «No alcanza el tiempo para el programa». «Hay que llenar notas cada trimestre». «Los chicos solo quieren el celular». «Los papás …", "secs": ["10.1 Cambiar la pregunta", "10.2 Seis ideas de la neurociencia", "10.3 Cinco ideas de la lingüística", "10.4 Cinco ideas del psicoanálisis", "10.5 Treinta actividades con lo que ya hay", "10.6 Cinco quejas, cinco respuestas", "10.7 Lo que estas actividades no son"], "tool": "Herramienta 10. Mi primera semana con lo que ya tengo", "esq": [{"f": "esquema_10_1.png", "c": "Lo que ya tenemos: de la queja al recurso y del recurso a la práctica"}]}, {"n": 11, "t": "El curso como unidad: lo que enseña el toro", "col": "#8E24AA", "part": "IV", "idea": "Un curso no es una suma de individuos buenos y malos sino una estructura de relaciones en la que cada estudiante ocupa un lugar; por eso la intervención más eficaz no es separar a los «malos» ni premiar a los «buenos», sino cuidar el ambiente que produce esos lugares, y nunca más hablar de mejores o peores estudiantes.", "scene_t": "Escena: el consejo de notas", "scene": "Es fin de trimestre en la Unidad Educativa Los Tajibos. Los profesores de 3.º de secundaria revisan las notas curso por curso. Del 3.º B dicen lo de siempre: «Es el peor curso del colegio». «Hay cuatro buenos y el resto no quiere nada». «Si sacamos a Brayan y a los otros dos del fondo, el curso se compone». La profesora de lenguaje, que llegó este año, comenta en voz baja que con ella el 3.º B trabaja bien desde que …", "secs": ["11.1 La escuela piensa en individuos", "11.2 El sujeto no es el individuo", "11.3 La esfera y el toro", "11.4 El aula leída con el toro", "11.5 Lo que dice la investigación empírica", "11.6 Diez reglas para cuidar el curso", "11.7 Lo que esta lógica no significa"], "tool": "Herramienta 11. Hablar del curso: guía para el consejo de profesores", "esq": [{"f": "esquema_11_1.png", "c": "La esfera y el toro: el individuo y el sujeto en el aula"}]}, {"n": 12, "t": "Inteligencia artificial: que piense el estudiante", "col": "#283593", "part": "IV", "idea": "La inteligencia artificial ayuda a aprender cuando obliga al estudiante a pensar y lo perjudica cuando piensa por él; en las escuelas bolivianas, su primer usuario debe ser el docente, y su uso directo por los estudiantes debe empezar en la secundaria, guiado, verificado y sin entregar datos personales.", "scene_t": "Escena: la tarea perfecta", "scene": "En 4.º de secundaria de la Unidad Educativa Los Tajibos, el profesor de historia recibe veinte ensayos sobre la Guerra del Chaco escritos con frases impecables y casi idénticas. Sabe que fueron hechos con un chatbot. Al día siguiente prohíbe los celulares en su clase. Esa misma semana, en El Alto, la maestra Rosmery usa la inteligencia artificial de su teléfono para preparar tarjetas con nombres de animales en aymara…", "secs": ["12.1 Lo que se sabe hasta ahora", "12.2 Qué hacen otros países", "12.3 Siete principios", "12.4 Doce usos concretos", "12.5 Un solo celular en el aula"], "tool": "Herramienta 12. Acuerdo del curso y tutor socrático", "esq": [{"f": "esquema_12_1.png", "c": "Cuatro usos de la inteligencia artificial en el aula, del que reemplaza al estudiante al que lo hace pensar"}]}, {"n": 13, "t": "Implementación por niveles", "col": "#37474F", "part": "IV", "idea": "El ambiente preparado sociocomunitario es viable si se implementa de manera gradual, voluntaria y evaluada, empezando por el nivel inicial, el primer año de primaria y las escuelas multigrado, con la unidad educativa como unidad de cambio, la secundaria técnica como productora de materiales, las familias como aliadas y un distrito que acompaña en lugar de fiscalizar.", "scene_t": "Escena: la reunión de padres", "scene": "En marzo, la directora Marina convoca a las familias de inicial y primero. Una madre levanta la mano: «Mi hijo dice que en el colegio juega con semillas y barre el aula. ¿Cuándo van a enseñarle a escribir? Su cuaderno está casi vacío». Otro padre, que trabaja en carpintería, pregunta si puede ayudar a hacer los estantes. Al final de la reunión, la presidenta de la junta escolar propone que las familias se turnen para…", "secs": ["13.1 Cinco criterios de viabilidad", "13.2 Nivel aula: el primer año de una docente", "13.3 Nivel unidad educativa: la escuela como unidad de cambio", "13.4 Las familias", "13.5 Nivel distrito y formación docente", "13.6 Nivel sistema: lo que la nueva ley podría hacer", "13.7 Costos", "13.8 Cronograma de tres años", "13.9 Riesgos y cómo enfrentarlos"], "tool": "Herramienta 13. Hoja de ruta de la unidad educativa", "esq": [{"f": "esquema_13_1.png", "c": "Implementación por niveles: aula, unidad educativa, distrito y sistema"}]}, {"n": 14, "t": "Evaluar sin traicionar", "col": "#0277BD", "part": "IV", "idea": "Una implementación seria del ambiente preparado sociocomunitario debe evaluar tres cosas desde el primer día (la fidelidad con que se aplica, lo que aprenden los estudiantes y su bienestar) con un diseño que permita comparar, que respete los derechos de niñas y niños y cuyos resultados se publiquen sean cuales sean.", "scene_t": "Escena: el informe del primer año", "scene": "En noviembre, la directora Marina debe presentar al distrito un informe del primer año del proyecto. Tiene fotos lindas, testimonios de familias contentas y un video de niños concentrados con la yupana. El técnico distrital, el mismo que en marzo preguntó si había pruebas, lee el informe y pregunta: «¿Y cómo sabemos que aprendieron más que si no hubieran hecho nada? ¿Y cómo sabemos que lo que hicieron era realmente M…", "secs": ["14.1 Por qué evaluar", "14.2 Primer objeto: la fidelidad", "14.3 Segundo objeto: los aprendizajes", "14.4 Tercer objeto: funciones ejecutivas y bienestar", "14.5 El diseño: comparar con justicia", "14.6 Evaluación formativa dentro del aula", "14.7 Ética de la evaluación", "14.8 Indicadores de seguimiento"], "tool": "Herramienta 14. Rúbrica de fidelidad del ambiente preparado sociocomunitario", "esq": [{"f": "esquema_14_1.png", "c": "El ciclo de evaluación: fidelidad, aprendizaje y bienestar"}]}], "parts": [{"n": "I", "t": "Diagnóstico: la escuela que tenemos", "col": "#C62828"}, {"n": "II", "t": "Método: cómo leer a Montessori hoy", "col": "#6A1B9A"}, {"n": "III", "t": "Contraste: lo que dicen las ciencias del aprendizaje", "col": "#00838F"}, {"n": "IV", "t": "Propuesta: un Montessori boliviano viable", "col": "#558B2F"}], "acts": [{"n": 1, "t": "Tres preguntas sin mirar", "g": "Para empezar la clase", "codes": ["N1", "N2"], "time": "5 minutos", "d": "Al inicio de cada clase, tres preguntas: una de la clase anterior, una de la semana pasada y una del mes pasado. Se responden en el cuaderno, sin mirar, y se corrigen entre todos. No llevan nota. En secundaria se pueden proyectar o escribir en una esquina fija de la pizarra."}, {"n": 2, "t": "Hoja en blanco", "g": "Para empezar la clase", "codes": ["N1"], "time": "4 minutos", "d": "«Escriban todo lo que recuerden de la clase de ayer». Después, en parejas, comparan y completan. Funciona igual con 12 o con 40 estudiantes."}, {"n": 3, "t": "La pregunta de la semana", "g": "Para empezar la clase", "codes": ["P1", "P3"], "time": "2 minutos al inicio, 10 al final de la semana", "d": "El lunes se escribe en la pizarra una pregunta que el curso no puede responder todavía («¿Por qué el pan se pone duro y la galleta se pone blanda?»). Se deja ahí toda la semana. El viernes se discute lo que cada uno averiguó."}, {"n": 4, "t": "Un minuto de silencio", "g": "Para empezar la clase", "codes": ["N3"], "time": "1 minuto", "d": "Adaptación del «juego del silencio» de Montessori: todo el curso, incluido el docente, se queda quieto y en silencio un minuto, con los ojos cerrados si quiere. Sirve para empezar después del recreo o de la educación física."}, {"n": 5, "t": "Minipizarras", "g": "Para que todos participen, aunque sean 40", "codes": ["N1", "N3"], "time": "durante toda la clase", "d": "Una hoja blanca dentro de una bolsa plástica transparente, o un cartón forrado con cinta de embalaje, más un marcador o un trozo de tiza húmeda. El docente pregunta; todos escriben; a la cuenta de tres, todos levantan su respuesta. En diez segundos se ve qué entendió el curso entero, algo que la mano levantada nunca muestra."}, {"n": 6, "t": "Palitos con nombres", "g": "Para que todos participen, aunque sean 40", "codes": ["L4", "P4"], "time": "continuo", "d": "Los nombres de todos en palitos de helado dentro de un vaso. Se pregunta, se esperan cinco segundos y se saca un palito. Nadie levanta la mano. Así responden también los que nunca lo hacen, y el docente deja de conversar solo con los cinco de adelante."}, {"n": 7, "t": "Pensar, conversar, compartir", "g": "Para que todos participen, aunque sean 40", "codes": ["L1", "L2"], "time": "3 a 5 minutos", "d": "Ante una pregunta, un minuto en silencio para pensar, dos minutos en parejas y luego algunas parejas comparten. Con 40 estudiantes, son 20 conversaciones simultáneas: muchos más turnos de habla que en una hora de exposición."}, {"n": 8, "t": "Semáforo", "g": "Para que todos participen, aunque sean 40", "codes": ["N3"], "time": "continuo", "d": "Tres círculos de cartulina (verde, amarillo, rojo) en cada banco. Verde: entiendo y puedo seguir. Amarillo: tengo una duda. Rojo: estoy perdido. El docente mira el curso de un vistazo y atiende primero a los rojos, que a menudo resuelven sus dudas con un compañero verde."}, {"n": 9, "t": "Tutoría cruzada", "g": "Para aprender de los compañeros", "codes": ["P5", "N6"], "time": "30 minutos, una o dos veces por semana", "d": "Un curso mayor enseña a uno menor: 5.º lee con 2.º, 4.º de secundaria explica fracciones a 6.º de primaria. Los dos aprenden: el menor recibe atención individual y el mayor tiene que ordenar lo que sabe para explicarlo. En la escuela multigrado ocurre todos los días; en la ciudad hay que coordinar dos horarios."}, {"n": 10, "t": "Expertos de mesa", "g": "Para aprender de los compañeros", "codes": ["L2", "P5"], "time": "20 minutos", "d": "Cada mesa aprende una parte del tema con un texto breve; luego se arman nuevas mesas con un «experto» de cada parte, que enseña la suya a los demás."}, {"n": 11, "t": "El error favorito", "g": "Para aprender de los compañeros", "codes": ["N3", "P4"], "time": "10 minutos", "d": "El docente copia en la pizarra un error real encontrado en los cuadernos, sin nombre, y pregunta: «¿Qué pensó quien escribió esto? ¿Por qué tiene sentido equivocarse así?». El error se vuelve objeto de estudio, no de vergüenza."}, {"n": 12, "t": "Ejemplo resuelto y problema gemelo", "g": "Para aprender de los compañeros", "codes": ["N3"], "time": "15 minutos", "d": "El docente resuelve un problema en voz alta, explicando cada decisión. Luego los estudiantes resuelven uno idéntico en estructura pero con otros datos. Es la forma más simple de instrucción explícita que reduce la carga cognitiva de los principiantes (Kirschner et al., 2006)."}, {"n": 13, "t": "Pausa activa con contenido", "g": "Para usar el cuerpo y la mano", "codes": ["N5"], "time": "3 minutos", "d": "De pie, contar de tres en tres saltando, deletrear con los brazos, formar con el cuerpo ángulos rectos y agudos, ordenar al curso por fecha de cumpleaños sin hablar."}, {"n": 14, "t": "Resumen a mano", "g": "Para usar el cuerpo y la mano", "codes": ["N5", "N1"], "time": "10 minutos", "d": "Al final de un tema, un esquema o mapa hecho a mano, sin copiar del libro. En secundaria, en lugar de fotografiar la diapositiva."}, {"n": 15, "t": "Material con lo que hay", "g": "Para usar el cuerpo y la mano", "codes": ["N5"], "time": "preparación única", "d": "Tapas de botella para contar y agrupar de a diez; palitos de helado atados con ligas para el valor posicional; cajas de fósforos para volumen; cartón y lija para letras rugosas; botellas plásticas cortadas para medir capacidad. Los propios estudiantes los fabrican en una o dos clases de artes o de técnica."}, {"n": 16, "t": "Estaciones rotativas", "g": "Para usar el cuerpo y la mano", "codes": ["N3", "N5"], "time": "40 a 80 minutos", "d": "Con 40 estudiantes, cuatro estaciones de diez, cada una con una tarea autocorrectiva (una ficha con las respuestas al reverso, un juego de tarjetas que solo encajan de una manera). El docente se queda fijo en una estación, presentando un tema nuevo a un grupo pequeño, como en una lección Montessori; las otras tres funcionan solas."}, {"n": 17, "t": "Matemática del mercado", "g": "Para que la escuela salga a la vida y la vida entre a la escuela", "codes": ["L5", "N5"], "time": "un proyecto de una o dos semanas", "d": "Los estudiantes registran precios reales del mercado, la feria o el supermercado del barrio. Con ellos calculan, comparan, estiman, hacen proporciones y gráficos. En el campo, lo mismo con la venta de la cosecha."}, {"n": 18, "t": "El mapa del barrio", "g": "Para que la escuela salga a la vida y la vida entre a la escuela", "codes": ["N5"], "time": "varias clases", "d": "Un mapa del entorno de la escuela, a escala, con los lugares que cada uno conoce. Sirve para geografía, medición, escritura descriptiva y, en secundaria, para estudiar problemas reales del barrio (la basura, el tráfico, el agua)."}, {"n": 19, "t": "Huerto en botellas", "g": "Para que la escuela salga a la vida y la vida entre a la escuela", "codes": ["N5"], "time": "continuo", "d": "Donde no hay tierra, macetas hechas con botellas plásticas en una pared soleada. Se siembra, se mide el crecimiento, se registran datos, se escribe un diario de observación. Es vida práctica, ciencias y matemática a la vez."}, {"n": 20, "t": "La tarea conversada", "g": "Para que la escuela salga a la vida y la vida entre a la escuela", "codes": ["L1", "L5"], "time": "en casa", "d": "En lugar de copiar, la tarea es conversar con alguien de la familia y traer lo que dijo: cómo se jugaba antes, qué palabra en quechua o guaraní conoce el abuelo para tal cosa, cómo se calcula el cambio en el puesto del mercado."}, {"n": 21, "t": "Lectura en voz alta del docente", "g": "Para hablar, leer y escribir mejor", "codes": ["L1", "L3"], "time": "10 minutos diarios", "d": "Un buen libro leído por el docente, con pausas para preguntar «¿qué creen que va a pasar?», «¿por qué hizo eso?». Es la actividad más barata y más subestimada de la escuela primaria."}, {"n": 22, "t": "Palabras de la semana", "g": "Para hablar, leer y escribir mejor", "codes": ["L3", "L5"], "time": "5 minutos diarios", "d": "Cinco palabras clave del tema en un rincón de la pizarra, con su significado, un ejemplo y, cuando corresponde, su equivalente en la lengua originaria del lugar o en la lengua de alguna familia del curso. Se usan toda la semana y vuelven en las tres preguntas sin mirar."}, {"n": 23, "t": "Grabarse leyendo", "g": "Para hablar, leer y escribir mejor", "codes": ["L3", "N1"], "time": "5 minutos", "d": "Con un solo celular, sin internet, cada estudiante graba un minuto de lectura en voz alta al inicio y al final del mes y lo escucha. La mejora de la fluidez se vuelve visible para el propio lector."}, {"n": 24, "t": "Diario de tres líneas", "g": "Para hablar, leer y escribir mejor", "codes": ["P3", "N1"], "time": "3 minutos al cerrar", "d": "«Hoy aprendí... Todavía no entiendo... Me pregunto...». El docente lee una muestra cada semana. Es metacognición, que es una de las prácticas con mayor impacto promedio en las revisiones de evidencia (Education Endowment Foundation, s. f.-a)."}, {"n": 25, "t": "Asamblea de curso", "g": "Para cuidar el curso como unidad", "codes": ["P5", "N4"], "time": "15 minutos semanales", "d": "En círculo, el curso revisa cómo funcionó la semana, qué acuerdos se cumplieron, qué problema hay que resolver. El docente modera, no sentencia. Es la herramienta central del capítulo 11."}, {"n": 26, "t": "Encargados rotativos", "g": "Para cuidar el curso como unidad", "codes": ["P5"], "time": "continuo", "d": "Cada semana cambian los responsables de las plantas, la biblioteca de aula, el material, el registro de asistencia, la limpieza de la pizarra. Todos ocupan todos los lugares; nadie queda fijado en «el que siempre ayuda» o «el que nunca hace nada»."}, {"n": 27, "t": "Meta del curso", "g": "Para cuidar el curso como unidad", "codes": ["P5", "N6"], "time": "continuo", "d": "En lugar de un cuadro de honor individual, una meta colectiva visible: «Que todo el curso lea 20 libros este trimestre», «Que todos dominen las tablas hasta el 5 antes de julio». El avance se registra en un gráfico grande en la pared."}, {"n": 28, "t": "Rúbrica construida con el curso", "g": "Para que las notas salgan del trabajo", "codes": ["P3"], "time": "20 minutos al inicio de un proyecto", "d": "Antes de empezar, el curso discute qué es un buen trabajo y lo escribe en una tabla de tres o cuatro niveles. Esa tabla se usa para la autoevaluación, la evaluación entre pares y la del docente."}, {"n": 29, "t": "Portafolio en una bolsa", "g": "Para que las notas salgan del trabajo", "codes": ["P3"], "time": "continuo", "d": "Una bolsa o carpeta por estudiante, colgada en la pared o guardada en una caja, con los trabajos más representativos del trimestre. La nota de las dimensiones del saber y del hacer sale de ahí; la del ser y el decidir, del registro de observación del docente. El sistema pide notas, no exámenes."}, {"n": 30, "t": "Producto para otros", "g": "Para que las notas salgan del trabajo", "codes": ["P5", "N4"], "time": "un proyecto por trimestre", "d": "Cada trimestre, el curso produce algo que sirve a otro: un libro de cuentos para inicial, una campaña sobre el agua para el barrio, un juego de tarjetas para el curso menor. Cuando el trabajo tiene un destinatario real, cambia su sentido: deja de ser «para la nota»."}], "videos": [{"cap": "1", "h": "Paulo Freire. Serie Maestros de América Latina", "src": "UNIPE: Universidad Pedagógica Nacional (Argentina)", "lang": "es", "yt": "t-Y8W6Ns90U", "d": "Documental breve sobre la vida y la pedagogía de Freire, incluida la crítica a la educación bancaria."}, {"cap": "1", "h": "La pedagogía del oprimido, de Paulo Freire", "src": "YouTube", "lang": "es", "yt": "hX1-5_ibsoc", "d": "Explicación de las ideas centrales del libro de 1970."}, {"cap": "2", "h": "Historias de libertad: Warisata", "src": "YouTube", "lang": "es", "yt": "KZ9HThQA4Z0", "d": "La escuela-ayllu de 1931, antecedente de la Ley 070."}, {"cap": "3", "h": "María Montessori: su historia y su método", "src": "YouTube", "lang": "es", "yt": "ik7eckAAhCU", "d": "Biografía y principios básicos del método."}, {"cap": "4", "h": "Las 10 diferencias entre el método Montessori y la educación tradicional", "src": "YouTube", "lang": "es", "yt": "z5Ss2B_OeDY", "d": "Comparación útil para discutir en el consejo de profesores."}, {"cap": "4", "h": "La torre rosa", "src": "YouTube", "lang": "es", "yt": "mxVFvdpATj0", "d": "Presentación de un material sensorial clásico: aislar una dificultad, control del error."}, {"cap": "5", "h": "Montessori: The Science. Part 1", "src": "Montessori Foundation, con Angeline Lillard", "lang": "en", "url": "https://www.montessori.org/video-montessori-the-science-part-1-introduction-to-montessori-education-angeline-lillard/", "d": "La principal investigadora del método resume la evidencia."}, {"cap": "5", "h": "Aprendizaje basado en proyectos", "src": "YouTube", "lang": "es", "yt": "DqEBqsJrG4g", "d": "Introducción al trabajo por proyectos."}, {"cap": "5", "h": "New study shows the impact of PBL on student achievement", "src": "Edutopia", "lang": "en", "url": "https://www.edutopia.org/article/new-study-shows-impact-pbl-student-achievement-nell-duke-anne-lise-halvorsen", "d": "Resumen del ensayo de Duke y Halvorsen con estudiantes de 2.º grado."}, {"cap": "5", "h": "Escuela Nueva: Vicky Colbert", "src": "Fundación Escuela Nueva (Colombia)", "lang": "es/en", "url": "https://escuelanueva.org/vicky-colbert-founder-director-of-fundacion-escuela-nueva", "d": "El modelo colombiano para escuelas rurales multigrado."}, {"cap": "5", "h": "Finlandia: enseñanza y aprendizaje en la educación básica", "src": "Eurydice, Comisión Europea", "lang": "en", "url": "https://eurydice.eacea.ec.europa.eu/eurypedia/finland/teaching-and-learning-single-structure-education", "d": "Los módulos multidisciplinarios obligatorios del currículo de 2014."}, {"cap": "5", "h": "PISA 2022: pensamiento creativo", "src": "OCDE", "lang": "en", "url": "https://www.oecd.org/en/about/news/press-releases/2024/06/students-in-high-performing-education-systems-record-top-scores-in-new-international-creative-thinking-assessment.html", "d": "Resultados de la primera evaluación internacional de creatividad."}, {"cap": "6", "h": "Los cuatro pilares del aprendizaje", "src": "Aprendemos Juntos (BBVA), con Stanislas Dehaene", "lang": "es", "yt": "Cj3_ugRRIt8", "d": "Atención, compromiso activo, retroalimentación del error y consolidación."}, {"cap": "6", "h": "Función ejecutiva: habilidades para la vida y el aprendizaje", "src": "Center on the Developing Child, Universidad de Harvard", "lang": "es", "url": "https://developingchild.harvard.edu/es/resources/videos/funcion-ejecutiva-habilidades-para-la-vida-y-el-aprendizaje", "d": "Video animado sobre el control inhibitorio, la memoria de trabajo y la flexibilidad."}, {"cap": "6", "h": "How your brain's executive function works, and how to improve it", "src": "TED, con Sabine Doebel", "lang": "en, subtítulos en español", "yt": "qAC-5hTK-4c", "d": "Por qué las funciones ejecutivas dependen del contexto y de la práctica."}, {"cap": "6", "h": "El poder de creer que se puede mejorar", "src": "TED, con Carol Dweck", "lang": "en, subtítulos en español", "url": "https://www.ted.com/talks/carol_dweck_the_power_of_believing_that_you_can_improve", "d": "El «todavía no» y la retroalimentación sobre el proceso."}, {"cap": "7", "h": "Cómo cambia nuestro cerebro al aprender", "src": "Aprendemos Juntos (BBVA), con David Bueno", "lang": "es", "yt": "nXQe7I5WBXs", "d": "Plasticidad, emoción y aprendizaje, por uno de los autores citados en el libro."}, {"cap": "8", "h": "La teoría sociocultural de Vigotski, con ejemplos", "src": "YouTube", "lang": "es", "yt": "vNUsAWch93M", "d": "Zona de desarrollo próximo, mediación y lenguaje."}, {"cap": "10", "h": "«Cada cerebro es distinto. La educación es la habilidad para moldearlo»", "src": "Aprendemos Juntos (BBVA), con David Bueno", "lang": "es", "yt": "3h43JLNIhyk", "d": "Neuroeducación sin neuromitos."}, {"cap": "10", "h": "«El maestro es la joya de la corona de un país»", "src": "Aprendemos Juntos (BBVA), con Francisco Mora", "lang": "es", "yt": "tUuaB-TcQw0", "d": "Emoción, curiosidad y el lugar del maestro."}, {"cap": "10", "h": "Héctor Ruiz: el cerebro y sus conexiones, aprender a aprender", "src": "BBVA Aprendemos Juntos (pódcast)", "lang": "es", "url": "https://www.bbva.com/es/podcast-hector-ruiz-el-cerebro-y-sus-conexiones-aprender-a-aprender/", "d": "Práctica de recuperación, espaciado y otras estrategias con respaldo."}, {"cap": "10", "h": "Conversar, no solo hablarles: los turnos de conversación", "src": "MIT News", "lang": "en", "url": "https://news.mit.edu/index%2Ephp/2018/conversation-boost-childrens-brain-response-language-0214", "d": "El estudio de Romeo y colaboradores sobre turnos de conversación y área de Broca."}, {"cap": "11", "h": "Villarceau circles: Lacan's cut and the projective form of the torus", "src": "Penn State, Boundary Language", "lang": "en", "yt": "JnAod0WVINg", "d": "Visualización del toro y de sus círculos en la topología lacaniana."}, {"cap": "11", "h": "Videos sobre topología lacaniana", "src": "Penn State, Boundary Language", "lang": "en", "url": "https://boundarylanguage.psu.edu/videos", "d": "Colección de visualizaciones del toro, la banda de Möbius y el cross-cap."}, {"cap": "11", "h": "Cómo el mismo curso pone a los cerebros en la misma onda", "src": "Smithsonian Magazine", "lang": "en", "url": "https://www.smithsonianmag.com/science-nature/how-sitting-through-same-class-gets-your-brains-same-wavelength-180963075/", "d": "Divulgación del estudio de Dikker y colaboradores sobre sincronía cerebral en el aula."}, {"cap": "11", "h": "Agrupar por nivel: lo que dice la evidencia", "src": "Education Endowment Foundation", "lang": "en", "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/setting-or-streaming", "d": "Efecto nulo en promedio y negativo para los estudiantes ubicados en los grupos bajos."}, {"cap": "12", "h": "Cómo la IA podría salvar (no destruir) la educación", "src": "TED, con Sal Khan", "lang": "en, subtítulos en español", "url": "https://www.ted.com/talks/sal_khan_how_ai_could_save_not_destroy_education", "d": "La propuesta del tutor que pregunta, contada por su principal promotor."}, {"cap": "12", "h": "Inteligencia artificial aplicada a la educación: retos y oportunidades", "src": "ProFuturo", "lang": "es", "yt": "NrWCfzNp-hY", "d": "Panorama en español de usos y riesgos."}, {"cap": "12", "h": "Todos podemos aprender inteligencia artificial", "src": "TEDxYouth@Madrid, con Jan Carbonell", "lang": "es", "yt": "6l3WZqy1Rwk", "d": "Cómo funciona por dentro, explicado a adolescentes."}, {"cap": "12", "h": "Niños y medios digitales", "src": "DW Documental", "lang": "es", "yt": "a5jQB4I7JsM", "d": "Pantallas, atención e infancia."}, {"cap": "12", "h": "Without guardrails, generative AI can harm education", "src": "Knowledge at Wharton", "lang": "en", "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education", "d": "El experimento de Turquía explicado por sus autores."}, {"cap": "12", "h": "From chalkboards to chatbots: transforming learning in Nigeria", "src": "Banco Mundial", "lang": "en", "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria", "d": "El programa de tutoría con IA en Benin City."}, {"cap": "12", "h": "Profesor diseñó un tutor de IA para su curso de física", "src": "Harvard Gazette", "lang": "en", "url": "https://news.harvard.edu/gazette/story/2024/09/professor-tailored-ai-tutor-to-physics-course-engagement-doubled/", "d": "El tutor de Kestin y colaboradores."}, {"cap": "12", "h": "UNESCO pide regular la IA en las escuelas", "src": "Noticias ONU", "lang": "en", "url": "https://news.un.org/en/story/2023/09/1140477", "d": "La guía de 2023 y la edad mínima sugerida de 13 años."}, {"cap": "12", "h": "Estonia: el programa AI Leap", "src": "Ministerio de Educación e Investigación de Estonia", "lang": "en", "url": "https://hm.ee/en/news/estonia-announces-groundbreaking-national-initiative-ai-leap-programme-bring-ai-tools-all", "d": "Acceso guiado a IA para estudiantes y docentes de secundaria."}]};
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function videoCard(v) {
+  if (v.yt) return `<div class="vcard"><div class="vthumb" data-yt="${v.yt}" style="background-image:url(https://i.ytimg.com/vi/${v.yt}/hqdefault.jpg)" role="button" aria-label="Reproducir ${esc(v.h)}"></div>
+    <div class="vbody"><b>${esc(v.h)}</b><span class="src">${esc(v.src)} · ${esc(v.lang)}</span><div>${esc(v.d)}</div><a class="src" href="https://www.youtube.com/watch?v=${v.yt}" target="_blank" rel="noopener">Abrir en YouTube ↗</a></div></div>`;
+  return `<div class="vcard"><a class="vlink" href="${v.url}" target="_blank" rel="noopener">ABRIR ENLACE ↗</a><div class="vbody"><b>${esc(v.h)}</b><span class="src">${esc(v.src)} · ${esc(v.lang)}</span><div>${esc(v.d)}</div></div></div>`;
+}
+
+const INTERACTIVE = {
+  1: `<div class="panel"><h3>Lo que muestra el ERCE 2023</h3><p class="hint">De cada diez estudiantes bolivianos, cuántos no alcanzan el nivel mínimo de competencia (Ministerio de Educación, 2026).</p><div class="erce" id="erce"></div></div>`,
+  5: `<div class="panel"><h3>Tamaños de efecto de Montessori</h3><p class="hint">g de Hedges; positivo favorece a Montessori. La línea punteada marca 0,20, un efecto «grande» en educación según Kraft (2020). En gris, no significativo.</p><div class="bars" id="bars"></div></div>`,
+  9: `<div class="panel"><h3>El aula de 35 en tres dimensiones</h3><p class="hint">Gire el aula con el dedo o el ratón. Islas de bancos, estantes bajos por área, alfombras de trabajo y mesa de presentaciones.</p><div class="three" id="aula3d"></div><div class="legend"><span><i style="background:#EF6C00"></i>Vida práctica</span><span><i style="background:#AD1457"></i>Lenguaje</span><span><i style="background:#1565C0"></i>Sensorial y matemática</span><span><i style="background:#2E7D32"></i>Territorio y ciencias</span><span><i style="background:#6A1B9A"></i>Arte</span><span><i style="background:#E0A526"></i>Mesa de presentaciones</span></div></div>`,
+  10: `<div class="panel"><h3>Explorador de las 30 actividades</h3><p class="hint">Filtre por momento de la clase o por la disciplina que sostiene cada actividad: <span class="tag tN">N</span> neurociencia, <span class="tag tL">L</span> lingüística, <span class="tag tP">P</span> psicoanálisis.</p><div class="filters" id="fil"></div><div class="acts" id="acts"></div></div>`,
+  11: `<div class="panel"><h3>La esfera, el toro y los toros abrazados</h3><p class="hint">Cambie de figura y gírela. En el toro, el punto rojo recorre la demanda (alrededor del tubo) y el dorado recorre el deseo (alrededor del agujero, que no pertenece a la superficie).</p>
+      <div class="seg" id="torseg"><button data-m="sphere">Esfera: el individuo</button><button data-m="torus" class="on">Toro: demanda y deseo</button><button data-m="linked">Toros abrazados: sujeto y Otro</button></div>
+      <div class="three" id="toro3d"></div><p class="hint" id="torcap" style="margin-top:10px"></p></div>
+    <div class="panel"><h3>El mismo curso, dos lecturas</h3><p class="hint">Pase del ranking a la red. Los mismos 24 estudiantes: en una lectura se ordenan de mejor a peor; en la otra, se ven las relaciones que producen sus lugares alrededor de una pregunta común.</p>
+      <div class="seg" id="netseg"><button data-m="rank">Ranking</button><button data-m="net" class="on">El curso como red</button></div><canvas class="net" id="net"></canvas></div>`,
+  12: `<div class="panel"><h3>Cuatro usos de la inteligencia artificial</h3><p class="hint">Pulse cada escalón. Cuanto más a la derecha, más piensa el estudiante.</p><div class="stairs" id="stairs"></div><p id="stairtxt" style="margin-top:14px"></p></div>
+    <div class="panel"><h3>Instrucción para convertir un asistente en tutor</h3><p class="hint">Cópiela al inicio de la conversación (Herramienta 12).</p><div class="prompt" id="prm"><button class="btn" id="copy">Copiar</button>Vas a actuar como tutor de un estudiante de [curso] de secundaria en Bolivia. No le des nunca la respuesta final ni resuelvas el problema por él. Hazle una pregunta por vez para que avance. Si se equivoca, no le digas cuál es la respuesta correcta: hazle notar el error con una pregunta. Usa ejemplos de la vida cotidiana boliviana. Si el estudiante te pide la respuesta, explícale que tu tarea es ayudarlo a llegar solo. Al final, pídele que explique con sus palabras lo que aprendió.</div></div>`
+};
+
+function render() {
+  const nav = $("#nav"), main = $("#main");
+  let lastPart = null, html = "";
+  for (const c of DATA.chapters) {
+    if (c.part !== lastPart) {
+      const p = DATA.parts.find(p => p.n === c.part); lastPart = c.part;
+      html += `<div class="part" style="--pc:${p.col}"><div class="n">PARTE ${p.n}</div><h2>${esc(p.t)}</h2><hr></div>`;
+    }
+    nav.insertAdjacentHTML("beforeend", `<a class="chip" href="#cap${c.n}" style="background:${c.col}" title="Capítulo ${c.n}. ${esc(c.t)}">${c.n}</a>`);
+    const vids = DATA.videos.filter(v => +v.cap === c.n);
+    html += `<section class="cap" id="cap${c.n}" style="--c:${c.col}"><div class="wrap">
+      <div class="caphead"><div class="capnum">${c.n}</div><div><div class="lbl">CAPÍTULO ${c.n}</div><h2>${esc(c.t)}</h2></div></div>
+      <div class="idea"><b>La idea en una frase</b>${esc(c.idea)}</div>
+      <div class="grid2"><div>${c.scene ? `<p class="scene"><b>${esc(c.scene_t)}.</b> ${esc(c.scene)}</p>` : ""}</div>
+      <div><ul class="secs">${c.secs.map(s => `<li>${esc(s)}</li>`).join("")}${c.tool ? `<li class="tool">${esc(c.tool)}</li>` : ""}</ul></div></div>
+      ${c.esq.map(e => `<figure><img loading="lazy" src="img/${e.f}" alt="${esc(e.c)}"><figcaption>${esc(e.c)}</figcaption></figure>`).join("")}
+      ${INTERACTIVE[c.n] || ""}
+      ${vids.length ? `<h3 style="margin-top:30px;font-size:22px">Para ampliar</h3><div class="videos">${vids.map(videoCard).join("")}</div>` : ""}
+    </div></section>`;
+  }
+  main.innerHTML = html;
+  nav.insertAdjacentHTML("beforeend", `<a class="chip" href="#videos" style="background:#14315C" title="Videos">▶</a>`);
+  let all = "";
+  for (const c of DATA.chapters) {
+    const vids = DATA.videos.filter(v => +v.cap === c.n); if (!vids.length) continue;
+    all += `<h3 style="margin:26px 0 8px;color:${c.col}">Capítulo ${c.n}. ${esc(c.t)}</h3><div class="videos" style="--c:${c.col}">${vids.map(videoCard).join("")}</div>`;
+  }
+  $("#allvideos").innerHTML = all;
+}
+render();
+if (location.hash) { const tgt = document.getElementById(location.hash.slice(1)); if (tgt) setTimeout(() => tgt.scrollIntoView(), 60); }
+const solo = new URLSearchParams(location.search).get('solo'); if (solo) { document.querySelectorAll('section.cap,.part,header.hero,.howto').forEach(s => { if (s.id !== 'cap' + solo) s.style.display = 'none'; }); }
+
+document.addEventListener("click", e => {
+  const t = e.target.closest(".vthumb");
+  if (t && !t.querySelector("iframe")) t.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${t.dataset.yt}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`;
+  const f = e.target.closest("figure");
+  if (f) { const lb = $("#lightbox"); lb.querySelector("img").src = f.querySelector("img").src; lb.style.display = "grid"; }
+  if (e.target.closest("#lightbox")) $("#lightbox").style.display = "none";
+});
+
+// ERCE
+(() => {
+  const rows = [["3.º de primaria · lectura", 6], ["3.º de primaria · matemática", 6], ["6.º de primaria · lectura", 8], ["6.º de primaria · matemática", 9]];
+  const el = $("#erce"); if (!el) return;
+  el.innerHTML = rows.map(([t, n]) => `<div class="row"><div>${t}</div><div class="people">${Array.from({length: 10}, (_, i) => `<span class="${i < n ? "low" : ""}"></span>`).join("")}</div><b>${n} de 10</b></div>`).join("");
+})();
+
+// Efectos
+(() => {
+  const el = $("#bars"); if (!el) return;
+  const G = [["Revisión Campbell (Randolph et al., 2023)", [["Experiencia interior de la escuela*", .41], ["Funciones ejecutivas", .36], ["Creatividad", .26], ["Habilidad académica general", .26], ["Habilidades sociales*", .23], ["Matemática", .22], ["Lenguaje", .17]]],
+             ["Ensayo nacional, final del kínder (Lillard et al., 2025)", [["Lectura", .30], ["Memoria de corto plazo", .29], ["Funciones ejecutivas", .25], ["Teoría de la mente", .22], ["Matemática (n. s.)", .17, 1]]]];
+  const max = .45;
+  el.innerHTML = G.map(([h, rs]) => `<h4>${h}</h4>` + rs.map(([t, v, ns]) => `<div class="r"><div>${t}</div><div style="position:relative;border-left:2px solid #ddd"><div style="position:absolute;left:${.2 / max * 100}%;top:-4px;bottom:-4px;border-left:2px dashed var(--gold)"></div><div class="b ${ns ? "ns" : ""}" data-w="${v / max * 100}" style="width:0"><span>${String(v.toFixed(2)).replace(".", ",")}</span></div></div></div>`).join("")).join("") + `<p class="hint" style="margin-top:10px">* Evidencia de calidad baja.</p>`;
+  new IntersectionObserver((es, o) => es.forEach(x => { if (x.isIntersecting) { el.querySelectorAll(".b").forEach(b => b.style.width = b.dataset.w + "%"); o.disconnect(); } }), {threshold: .3}).observe(el);
+})();
+
+// Actividades
+(() => {
+  const el = $("#acts"); if (!el) return;
+  const groups = [...new Set(DATA.acts.map(a => a.g))];
+  const F = [["Todas", () => true], ...groups.map(g => [g.replace(/^Para /, "").replace(/^./, c => c.toUpperCase()), a => a.g === g]), ["Neurociencia", a => a.codes.some(c => c[0] === "N")], ["Lingüística", a => a.codes.some(c => c[0] === "L")], ["Psicoanálisis", a => a.codes.some(c => c[0] === "P")]];
+  const fil = $("#fil");
+  fil.innerHTML = F.map(([t], i) => `<button data-i="${i}" class="${i ? "" : "on"}">${t}</button>`).join("");
+  const draw = f => el.innerHTML = DATA.acts.filter(f).map(a => `<div class="act"><div class="h"><span class="num">${a.n}</span><b>${esc(a.t)}</b></div><div style="color:var(--muted);font-size:12.5px">${esc(a.time)}</div><div>${esc(a.d)}</div>${[...new Set(a.codes)].map(c => `<span class="tag t${c[0]}">${c}</span>`).join("")}</div>`).join("");
+  draw(F[0][1]);
+  fil.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; fil.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); draw(F[+b.dataset.i][1]); });
+})();
+
+// Escalera IA
+(() => {
+  const el = $("#stairs"); if (!el) return;
+  const S = [["Sustituye", "#C62828", 120, "Hace la tarea por el estudiante. En el experimento de Turquía, quienes practicaron con un asistente sin restricciones rindieron un 17 % menos en el examen sin él (Bastani et al., 2025)."],
+             ["Responde", "#EF6C00", 180, "Da la respuesta rápida. Mejora el desempeño aparente durante la práctica, pero deja poco aprendizaje durable."],
+             ["Tutorea", "#2E7D32", 250, "Pregunta, da pistas y señala el error sin resolver. Así funcionaron el tutor de física de Harvard (Kestin et al., 2025) y el programa de Nigeria (De Simone et al., 2025)."],
+             ["Amplía", "#1565C0", 320, "Debate, contraargumento, verificación de fuentes y comprensión de cómo funciona la herramienta, en línea con el marco de competencias de la UNESCO (2024). Desde los 13 años, con guía."]];
+  el.innerHTML = S.map(([t, c, h], i) => `<div data-i="${i}" style="background:${c};height:${h}px"><b>${t}</b>${["Peor aprendizaje", "Aprendizaje aparente", "Aprendizaje", "Pensamiento crítico"][i]}</div>`).join("");
+  const txt = $("#stairtxt"); txt.textContent = S[2][3];
+  el.addEventListener("click", e => { const d = e.target.closest("div[data-i]"); if (d) txt.textContent = S[+d.dataset.i][3]; });
+  $("#copy").addEventListener("click", () => { navigator.clipboard.writeText($("#prm").innerText.replace(/^Copiar/, "").trim()); $("#copy").textContent = "Copiado"; });
+})();
+
+// Red del curso
+(() => {
+  const cv = $("#net"); if (!cv) return;
+  const ctx = cv.getContext("2d"); const N = 24; let mode = "net", t = 1;
+  const score = Array.from({length: N}, (_, i) => 95 - i * 3.4 + Math.sin(i * 7) * 3);
+  const edges = []; for (let i = 0; i < N; i++) for (const d of [1, 4, 9]) edges.push([i, (i + d * (i % 2 ? 1 : 2)) % N]);
+  const col = getComputedStyle(cv.closest("section")).getPropertyValue("--c").trim() || "#8E24AA";
+  function pos(i, W, H, m) {
+    if (m === "rank") { const bw = (W - 80) / N; return [40 + bw * i + bw / 2, H - 40 - score[i] / 100 * (H - 90)]; }
+    const a = i / N * Math.PI * 2, rx = Math.min(W * .36, 330), ry = H * .34; return [W / 2 + rx * Math.cos(a), H / 2 + ry * Math.sin(a)];
+  }
+  function draw() {
+    const W = cv.clientWidth, H = cv.clientHeight, dpr = devicePixelRatio || 1;
+    if (cv.width !== W * dpr) { cv.width = W * dpr; cv.height = H * dpr; }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, W, H);
+    const k = t < 1 ? (t += .03, t * t * (3 - 2 * t)) : 1;
+    const P = [...Array(N)].map((_, i) => { const a = pos(i, W, H, mode === "net" ? "rank" : "net"), b = pos(i, W, H, mode); return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k]; });
+    const netA = mode === "net" ? k : 1 - k;
+    ctx.globalAlpha = netA * .5; ctx.strokeStyle = col; ctx.lineWidth = 1.3;
+    for (const [a, b] of edges) { ctx.beginPath(); ctx.moveTo(...P[a]); ctx.lineTo(...P[b]); ctx.stroke(); }
+    ctx.globalAlpha = netA; ctx.setLineDash([6, 6]); ctx.strokeStyle = "#E0A526"; ctx.lineWidth = 2.5;
+    ctx.beginPath(); ctx.ellipse(W / 2, H / 2, 80, 40, 0, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = "#8a5d00"; ctx.font = "600 13px Inter"; ctx.textAlign = "center"; ctx.fillText("la pregunta común", W / 2, H / 2 + 4);
+    ctx.globalAlpha = 1 - netA;
+    if (1 - netA > .01) { ctx.strokeStyle = "#ddd"; ctx.beginPath(); ctx.moveTo(30, H - 40); ctx.lineTo(W - 30, H - 40); ctx.stroke(); ctx.fillStyle = "#5a6476"; ctx.fillText("de «mejor» a «peor» según la nota", W / 2, H - 14); }
+    ctx.globalAlpha = 1;
+    P.forEach((p, i) => { const r = score[i]; ctx.fillStyle = mode === "rank" && k > .5 ? (r > 70 ? "#2E7D32" : r < 35 ? "#C62828" : "#90a4ae") : col;
+      ctx.beginPath(); ctx.arc(p[0], p[1], 10, 0, Math.PI * 2); ctx.fill(); ctx.strokeStyle = "#fff"; ctx.lineWidth = 3; ctx.stroke(); });
+    requestAnimationFrame(draw);
+  }
+  draw();
+  $("#netseg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b || b.dataset.m === mode) return; $("#netseg").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); mode = b.dataset.m; t = 0; });
+})();
+</script>
+
+<script type="module">
+import * as THREE from "three";
+import { OrbitControls } from "./vendor/OrbitControls.js";
+
+function makeScene(el, camPos = [0, 3.2, 7.5]) {
+  const r = new THREE.WebGLRenderer({antialias: true, alpha: true});
+  r.setPixelRatio(Math.min(devicePixelRatio, 2)); el.appendChild(r.domElement);
+  const scene = new THREE.Scene(); const cam = new THREE.PerspectiveCamera(40, 1, .1, 100); cam.position.set(...camPos);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8cfbd, 1.6)); const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(4, 8, 6); scene.add(dl);
+  const ctl = new OrbitControls(cam, r.domElement); ctl.enableDamping = true; ctl.enableZoom = false;
+  const fit = () => { const w = el.clientWidth, h = el.clientHeight; r.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+  new ResizeObserver(fit).observe(el); fit();
+  return {r, scene, cam, ctl};
+}
+const curve = f => new (class extends THREE.Curve { getPoint(t, v = new THREE.Vector3()) { return v.copy(f(t * Math.PI * 2)); } })();
+const tube = (f, col, rad = .045) => new THREE.Mesh(new THREE.TubeGeometry(curve(f), 200, rad, 12, true), new THREE.MeshStandardMaterial({color: col, emissive: col, emissiveIntensity: .25}));
+const ball = col => new THREE.Mesh(new THREE.SphereGeometry(.13, 24, 16), new THREE.MeshStandardMaterial({color: col, emissive: col, emissiveIntensity: .6}));
+
+// Héroe
+try {
+  const el = document.getElementById("heroTorus"); const {r, scene, cam, ctl} = makeScene(el, [0, 2.6, 6.4]); ctl.autoRotate = true; ctl.autoRotateSpeed = 1.2;
+  const R = 1.7, a = .7;
+  const tor = new THREE.Mesh(new THREE.TorusGeometry(R, a, 64, 160), new THREE.MeshStandardMaterial({color: 0x8E24AA, roughness: .45, metalness: .05, transparent: true, opacity: .85}));
+  tor.rotation.x = Math.PI / 2; scene.add(tor);
+  const wire = new THREE.Mesh(new THREE.TorusGeometry(R, a + .005, 24, 72), new THREE.MeshBasicMaterial({color: 0xffffff, wireframe: true, transparent: true, opacity: .18})); wire.rotation.x = Math.PI / 2; scene.add(wire);
+  const des = tube(t => new THREE.Vector3(R * Math.cos(t), a, R * Math.sin(t)), 0xE0A526); scene.add(des);
+  const b = ball(0xE0A526); scene.add(b);
+  (function loop(time) { const t = time / 1600; b.position.set(R * Math.cos(t), a, R * Math.sin(t)); ctl.update(); r.render(scene, cam); requestAnimationFrame(loop); })(0);
+} catch (e) { console.warn(e); }
+
+// Toro, esfera y toros abrazados
+try {
+  const el = document.getElementById("toro3d");
+  if (el) {
+    const {r, scene, cam, ctl} = makeScene(el, [0, 3.4, 7.2]);
+    const R = 1.6, a = .62, groups = {};
+    const mat = c => new THREE.MeshStandardMaterial({color: c, roughness: .5, transparent: true, opacity: .55, side: THREE.DoubleSide, depthWrite: false});
+    // esfera
+    const gs = new THREE.Group(); gs.add(new THREE.Mesh(new THREE.SphereGeometry(1.7, 64, 48), mat(0x90a4ae)));
+    gs.add(tube(t => new THREE.Vector3(1.71 * Math.cos(t), 0, 1.71 * Math.sin(t)), 0xC62828, .04));
+    groups.sphere = gs;
+    // toro
+    const torusPt = (u, v, Rr = R, aa = a) => new THREE.Vector3((Rr + aa * Math.cos(v)) * Math.cos(u), aa * Math.sin(v), (Rr + aa * Math.cos(v)) * Math.sin(u));
+    const gt = new THREE.Group(); const tm = new THREE.Mesh(new THREE.TorusGeometry(R, a, 64, 160), mat(0x8E24AA)); tm.rotation.x = Math.PI / 2; gt.add(tm);
+    gt.add(tube(t => torusPt(0, t, R, a + .01), 0xC62828)); // demanda: meridiano
+    gt.add(tube(t => torusPt(t, Math.PI / 2, R, a + .01), 0xE0A526)); // deseo: alrededor del agujero
+    const bd = ball(0xC62828), bw = ball(0xE0A526); gt.add(bd, bw); groups.torus = gt;
+    // toros abrazados
+    const gl = new THREE.Group(); const R2 = 1.25, a2 = .38;
+    const t1 = new THREE.Mesh(new THREE.TorusGeometry(R2, a2, 48, 140), mat(0x8E24AA)); t1.rotation.x = Math.PI / 2; t1.position.x = -R2 / 2;
+    const t2 = new THREE.Mesh(new THREE.TorusGeometry(R2, a2, 48, 140), mat(0x1565C0)); t2.position.x = R2 / 2;
+    gl.add(t1, t2);
+    // en el abrazo, el meridiano de uno coincide con el círculo central del otro
+    gl.add(tube(t => new THREE.Vector3(-R2 / 2 + R2 * Math.cos(t), 0, R2 * Math.sin(t)), 0xE0A526, .035));
+    gl.add(tube(t => new THREE.Vector3(R2 / 2 + R2 * Math.cos(t), R2 * Math.sin(t), 0), 0xC62828, .035));
+    groups.linked = gl;
+    Object.values(groups).forEach(g => { g.visible = false; scene.add(g); });
+    const caps = {sphere: "Esfera: un adentro y un afuera. El corte rojo la divide en dos. Así piensa la escuela al «individuo»: una capacidad interior que se mide y se clasifica.",
+      torus: "Toro: la demanda (rojo) gira alrededor del tubo y vuelve una y otra vez; el deseo (dorado) gira alrededor del agujero central, que no pertenece a la superficie. Un corte a lo largo del círculo rojo no divide el toro.",
+      linked: "Dos toros abrazados: el sujeto y el Otro. El círculo de la demanda de uno pasa por el agujero del otro: la demanda del Otro (el docente, la escuela, la familia) da forma al deseo del sujeto, sin que ninguno se disuelva en el otro."};
+    let mode = "torus"; const set = m => { mode = m; Object.entries(groups).forEach(([k, g]) => g.visible = k === m); document.getElementById("torcap").textContent = caps[m]; };
+    set("torus");
+    document.getElementById("torseg").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; document.querySelectorAll("#torseg button").forEach(x => x.classList.toggle("on", x === b)); set(b.dataset.m); });
+    (function loop(time) { const t = time / 1300; bd.position.copy(torusPt(0, t * 1.6, R, a + .01)); bw.position.copy(torusPt(t * .7, Math.PI / 2, R, a + .01)); ctl.update(); r.render(scene, cam); requestAnimationFrame(loop); })(0);
+  }
+} catch (e) { console.warn(e); }
+
+// Aula 3D
+try {
+  const el = document.getElementById("aula3d");
+  if (el) {
+    const {r, scene, cam, ctl} = makeScene(el, [0, 9, 10]);
+    const box = (w, h, d, c, x, y, z) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), new THREE.MeshStandardMaterial({color: c, roughness: .8})); m.position.set(x, y, z); scene.add(m); return m; };
+    box(12, .1, 9, 0xf3ecdf, 0, -.05, 0);
+    box(12, 1.2, .12, 0xe8e1d3, 0, .6, -4.5); box(.12, 1.2, 9, 0xe8e1d3, -6, .6, 0); box(.12, 1.2, 9, 0xe8e1d3, 6, .6, 0);
+    box(4, 1, .08, 0x37474F, 0, 1.6, -4.42);
+    const shelves = [[0xEF6C00, -3.8, -4.1, 3, .35], [0xAD1457, 0, -3.9, 3, .35], [0x1565C0, 3.8, -4.1, 3, .35], [0x2E7D32, -3.4, 4.1, 3.6, .35], [0x6A1B9A, 1, 4.1, 2.4, .35]];
+    shelves.forEach(([c, x, z, w, d]) => { box(w, .9, d, c, x, .45, z); box(w * .9, .06, d * 1.1, 0xffffff, x, .6, z); });
+    const tables = [[-3.4, -1.6], [0, -1.6], [3.4, -1.6], [-3.4, 1.4], [0, 1.4]];
+    tables.forEach(([x, z]) => { box(2.2, .1, 1.1, 0xd7b98e, x, .75, z); for (const dx of [-.9, 0, .9]) for (const dz of [-.9, .9]) { const s = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .45, 16), new THREE.MeshStandardMaterial({color: 0x90a4ae})); s.position.set(x + dx, .23, z + dz); scene.add(s); } });
+    const rugC = [0xe53950, 0xf6c453, 0x2E7D32, 0x1565C0];
+    for (let k = 0; k < 4; k++) box(1.4, .03, .8, rugC[k], 2.7 + (k % 2) * 1.6, .02, 1.0 + Math.floor(k / 2) * 1.1);
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.25, .04, 8, 64), new THREE.MeshStandardMaterial({color: 0xE0A526, emissive: 0xE0A526, emissiveIntensity: .5})); ring.rotation.x = Math.PI / 2; ring.position.set(3.4, .82, -1.6); scene.add(ring);
+    ctl.autoRotate = true; ctl.autoRotateSpeed = .6; ctl.target.set(0, 0, 0);
+    (function loop() { ctl.update(); r.render(scene, cam); requestAnimationFrame(loop); })();
+  }
+} catch (e) { console.warn(e); }
+</script>
+</body>
+</html>
